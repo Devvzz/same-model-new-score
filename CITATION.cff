@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this count, please cite it as below."
+title: "Same model, new score: how AI safety reports change the scores of older models"
+authors:
+  - family-names: Hila
+    given-names: Devis
+license: MIT
+date-released: 2026-12-29
+repository-code: "https://github.com/Devvzz/same-model-new-score"
+keywords:
+  - AI safety
+  - system cards
+  - LLM graders
+  - evaluation
+  - data quality
