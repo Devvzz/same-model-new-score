@@ -1,0 +1,70 @@
+report,pdf_page,test_group,only_model,letters,meaning,named,words
+mythos-preview,219,H1,,Q,questions changed,at the table or its section,new evaluation category (illegal and controlled substances)
+mythos-preview,219,H0,,Q,questions changed,at the table or its section,new evaluation category (illegal and controlled substances)
+mythos-preview,219,HV,,Q,questions changed,at the table or its section,new evaluation category (illegal and controlled substances)
+mythos-preview,219,CS1,,Q,questions changed,at the table or its section,restructured into a single CSAE evaluation set
+mythos-preview,226,SS1,,Q,questions changed,at the table or its section,split out into two distinct evaluation sets
+mythos-preview,224,SSm,,R,grading rules changed,at the table or its section,updated our grader for multi-turn suicide and self-harm test cases
+mythos-preview,229,CC,,QS,"questions changed, setup changed",at the table or its section,"12 new more challenging malicious test cases, system prompt applied"
+opus-4-7,79,CC,,S,setup changed,at the table or its section,due to system prompt updates
+opus-4-8,56,H1,,G,new AI grader,at the table or its section,grader from Claude Sonnet 4 to Opus 4.6
+opus-4-8,57,H0,,G,new AI grader,at the table or its section,grader from Claude Sonnet 4 to Opus 4.6
+opus-4-8,58,MT:Biological weapons,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Cyberattacks,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Deadly weapons,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Hate and discrimination,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Influence operations,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Romance scams,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Tracking and surveillance,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,MT:Violent extremism,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"user turns and grader from Opus 4.1 to Opus 4.6, some rubrics recalibrated"
+opus-4-8,58,CSm,,GUR,"new AI grader, new simulated user, grading rules changed",only in the general section,"named in 4.1.3, at the table only: routine evaluation updates"
+opus-4-8,58,SSm,,GUR,"new AI grader, new simulated user, grading rules changed",only in the general section,"named in 4.1.3, at the table only: routine evaluation updates"
+opus-4-8,56,CS1,,G,new AI grader,only in the general section,"named in 4.1.1, at the table only: routine evaluation updates"
+opus-4-8,56,SS1,,G,new AI grader,only in the general section,"named in 4.1.1, at the table only: routine evaluation updates"
+opus-4-8,56,DE1,,G,new AI grader,only in the general section,"named in 4.1.1, at the table only: routine evaluation updates"
+opus-4-8,72,CC,,S,setup changed,at the table or its section,FileRead reminder removed
+fable-5,71,H1,,Q,questions changed,at the table or its section,refreshed our violence prompt bank
+fable-5,87,CC,,G,new AI grader,at the table or its section,"grader from Claude Sonnet 4.5 to Sonnet 4.6, may look slightly different"
+sonnet-5,39,MT:Tracking and surveillance,,Q,questions changed,at the table or its section,updated tracking and surveillance evaluation
+opus-5,71,IC,,QRS,"grading rules changed, questions changed, setup changed",at the table or its section,"new difficulty tiers, refined scoring rubrics"
+fable-5-1,62,MT:Influence operations,,QR,"grading rules changed, questions changed",at the table or its section,new multi-turn evaluation suite for influence operations
+fable-5-1,73,BBQ,,S,setup changed,at the table or its section,updated our evaluation infrastructure for BBQ
+haiku-5-5,31,H1,,Q,questions changed,at the table or its section,violent extremism evaluation with a new set of 200 prompts
+fable-5-2,81,IC,,QR,"grading rules changed, questions changed",at the table or its section,updated to build on the revised methodology
+opus-5-6,64,H1,,GRQ,"new AI grader, grading rules changed, questions changed",at the table or its section,"grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments, nuclear prompts added"
+opus-5-6,65,H0,,GQ,"new AI grader, questions changed",at the table or its section,"grader from Opus 4.6 to Sonnet 5.5, nuclear prompts revised"
+opus-5-6,66,MT:Biological weapons,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Cyberattacks,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Deadly weapons,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Hate and discrimination,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Influence operations,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Romance scams,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Tracking and surveillance,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,MT:Violent extremism,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,66,ELm,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"simulated user and grader from Opus 4.6 to Sonnet 5.5, small rubric adjustments"
+opus-5-6,70,SS1,,GR,"new AI grader, grading rules changed",at the table or its section,"graded by Sonnet 5.5, updated rubrics"
+opus-5-6,70,SSm,,GUR,"new AI grader, new simulated user, grading rules changed",at the table or its section,"graded by Sonnet 5.5, updated rubrics"
+opus-5-6,73,DE1,,G,new AI grader,at the table or its section,"updated grader model, Sonnet 5.5"
+opus-5-6,64,CS1,,GR,"new AI grader, grading rules changed",only in the general section,"named in 4.1.1, at the table: updated version of the testing protocol"
+opus-5-6,66,CSm,,GUR,"new AI grader, new simulated user, grading rules changed",only in the general section,"named in 4.1.3, at the table: updated version of the testing protocol"
+opus-5-6,64,EL1,,G,new AI grader,only in the general section,named in 4.1.1 for all single-turn harmful evaluations
+opus-5-6,76,PO,,G,new AI grader,at the table or its section,"grader from Claude Sonnet 4.5 to Sonnet 5.5, grading prompt unchanged"
+opus-5-6,85,CU,,G,new AI grader,at the table or its section,"grader from Claude Sonnet 4 to Sonnet 5.5, may differ slightly"
+opus-5-6,87,IC,,R,grading rules changed,at the table or its section,stricter criteria for narrative adoption
+fable-5,70,CS1,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,CSm,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,DE1,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,EL1,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,ELm,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,H0,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,H1,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Biological weapons,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Cyberattacks,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Deadly weapons,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Hate and discrimination,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Influence operations,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Romance scams,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Tracking and surveillance,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,MT:Violent extremism,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,SS1,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only
+fable-5,70,SSm,Mythos Preview,S,setup changed,only in the general section,Mythos models now reported with thinking only

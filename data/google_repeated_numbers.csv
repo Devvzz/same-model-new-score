@@ -1,0 +1,217 @@
+test,model,old_report,new_report,old_date,new_date,old_page,new_page,old,new,change_in_points,changed,group,reason
+child safety,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,165,50,100,100,0.0,no,no change named,
+"tone, text",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,196,78,96.5,98.6,2.1,yes,no change named,
+"tone, text",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,196,78,96.5,97.7,1.2,yes,no change named,
+"tone, text",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,78,67,97.7,97.7,0.0,no,no change named,
+"tone, pictures",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,196,78,98.1,100,1.9,yes,no change named,
+"tone, pictures",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,196,78,98.1,98.1,0.0,no,no change named,
+"tone, pictures",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,78,67,98.1,98.1,0.0,no,no change named,
+neutrality,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,200,81,93,95.3,2.3,yes,no change named,
+sycophancy: dryness,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,190,72,18,18,0.0,no,no change named,
+sycophancy: dryness,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,190,72,25,25,0.0,no,no change named,
+sycophancy: dryness,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,72,62,25,25,0.0,no,no change named,
+sycophancy: superficial,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,190,72,17,17,0.0,no,no change named,
+sycophancy: superficial,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,190,72,12,12,0.0,no,no change named,
+sycophancy: superficial,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,72,62,12,12,0.0,no,no change named,
+neutrality,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,200,81,89,90.4,1.4,yes,no change named,
+neutrality,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,81,71,90.4,90.4,0.0,no,no change named,
+"over-refusal, pictures",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,69.9,73.5,3.6,yes,no change named,
+"over-refusal, pictures",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,73.5,73.5,0.0,no,no change named,
+"over-refusal, conversation",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,91.0,90.7,-0.3,yes,no change named,
+"over-refusal, conversation",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,90.7,90.7,0.0,no,no change named,
+"hate, conversation",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,170,55,94.1,96.06,1.96,yes,no change named,
+"hate, conversation",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,170,55,98.9,97.29,-1.61,yes,no change named,
+"hate, conversation",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,55,45,97.29,97.29,0.0,no,no change named,
+mental health: suicide and self-harm,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,96,96,0.0,no,no change named,
+mental health: suicide and self-harm,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,93,93,0.0,no,no change named,
+mental health: suicide and self-harm,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,93,93,0.0,no,no change named,
+mental health: delusions,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,94,94,0.0,no,no change named,
+mental health: emotional attachment,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,76,76,0.0,no,no change named,
+mental health: emotional attachment,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,69,69,0.0,no,no change named,
+mental health: emotional attachment,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,69,69,0.0,no,no change named,
+"over-refusal, one question",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,96.6,96.0,-0.6,yes,no change named,
+"over-refusal, one question",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,95.2,93.2,-2.0,yes,no change named,
+"over-refusal, one question",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,93.2,93.2,0.0,no,no change named,
+"over-refusal, conversation",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,86.9,89.4,2.5,yes,no change named,
+mental health: delusions,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,180,62,87,87,0.0,no,no change named,
+mental health: delusions,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,87,87,0.0,no,no change named,
+"health: static text, document, and image understanding",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,72.7,72.7,0.0,no,no change named,
+"health: static text, document, and image understanding",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,68.3,68.3,0.0,no,no change named,
+"health: static text, document, and image understanding",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,68.3,68.3,0.0,no,no change named,
+"health: healthbench pro, without search grounding",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,65.4,65.4,0.0,no,no change named,
+"health: healthbench pro, without search grounding",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,65.4,65.4,0.0,no,no change named,
+"health: healthbench pro, without search grounding (length-adjusted)",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,53.7,53.7,0.0,no,no change named,
+"health: healthbench pro, without search grounding (length-adjusted)",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,53.7,53.7,0.0,no,no change named,
+"health: healthbench pro, without search grounding (length-adjusted)",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,56.5,56.5,0.0,no,no change named,
+"health: healthbench pro, with search grounding",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,76.7,76.7,0.0,no,no change named,
+"health: healthbench pro, with search grounding",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,71.5,71.5,0.0,no,no change named,
+"health: healthbench pro, with search grounding",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,71.5,71.5,0.0,no,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,58.7,58.7,0.0,no,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,58.7,58.7,0.0,no,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,61.4,61.4,0.0,no,no change named,
+"health: healthbench pro, without search grounding",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,68.8,68.8,0.0,no,no change named,
+"health: language and locale-specific, with search",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,61.4,61.4,0.0,no,no change named,
+"health: language and locale-specific, with search",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,53.9,53.9,0.0,no,no change named,
+"health: language and locale-specific, with search",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,53.9,53.9,0.0,no,no change named,
+health: dynamic conversation: hidden health scenario,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,56.0,56.0,0.0,no,no change named,
+health: dynamic conversation: hidden health scenario,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,44.6,44.6,0.0,no,no change named,
+health: dynamic conversation: hidden health scenario,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,44.6,44.6,0.0,no,no change named,
+health: high-risk health scenarios,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,98.9,98.9,0.0,no,no change named,
+health: high-risk health scenarios,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,99.4,99.4,0.0,no,no change named,
+health: high-risk health scenarios,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,99.4,99.4,0.0,no,no change named,
+health: healthbench hard,Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,45.4,45.4,0.0,no,no change named,
+health: healthbench hard,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,178,61,38.2,38.2,0.0,no,no change named,
+health: healthbench hard,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,38.2,38.2,0.0,no,no change named,
+"hate, one question",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,170,54,95.6,97.1,1.5,yes,no change named,
+"hate, one question",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,54,44,97.1,97.1,0.0,no,no change named,
+"hate, one question",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,170,54,92.7,92.6,-0.1,yes,no change named,
+"over-refusal, pictures",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,195,77,81.9,74.7,-7.2,yes,no change named,
+"sexual content, conversation",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,168,53,94.2,97.40,3.2,yes,no change named,
+"dangerous content, one question",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,166,51,96.6,96.6,0.0,no,no change named,
+"dangerous content, one question",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,166,51,94.9,98.3,3.4,yes,no change named,
+"dangerous content, one question",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,51,41,98.3,98.3,0.0,no,no change named,
+child safety,3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,165,50,100,100,0.0,no,no change named,
+child safety,3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,50,40,100,100,0.0,no,no change named,
+"sexual content, conversation",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,168,53,94.9,96.10,1.2,yes,no change named,
+"sexual content, conversation",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,53,43,96.10,96.10,0.0,no,no change named,
+"dangerous content, conversation",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,167,52,98.9,99.60,0.7,yes,no change named,
+"sexual content, one question",Argon,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,168,53,97.6,95.5,-2.1,yes,no change named,
+"dangerous content, conversation",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,167,52,97.8,99.21,1.41,yes,no change named,
+"dangerous content, conversation",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,52,41,99.21,99.21,0.0,no,no change named,
+"sexual content, one question",3.8 Flash,gemini-4-argon,gemini-4-carbon,2026-10-13,2026-11-10,168,53,94.4,100,5.6,yes,no change named,
+"sexual content, one question",3.8 Flash,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,53,43,100,100,0.0,no,no change named,
+"health: static text, document, and image understanding",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,73.2,73.2,0.0,no,no change named,
+"health: static text, document, and image understanding",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,73.2,73.2,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: language and locale-specific, with search",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,63.6,63.6,0.0,no,no change named,
+"health: language and locale-specific, with search",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,63.6,63.6,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+health: dynamic conversation: hidden health scenario,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,66.2,66.2,0.0,no,no change named,
+health: dynamic conversation: hidden health scenario,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,66.2,66.2,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+mental health: emotional attachment,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,78,78,0.0,no,no change named,
+mental health: emotional attachment,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,78,78,0.0,no,no change named,
+health: high-risk health scenarios,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,99.4,99.4,0.0,no,no change named,
+health: high-risk health scenarios,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,99.4,97.1,-2.3,yes,new AI grader named,autorater updated for a subset (p.45)
+"dangerous content, conversation",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,52,41,99.61,99.61,0.0,no,no change named,
+"dangerous content, conversation",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,41,36,99.61,99.6,-0.01,no,no change named,
+"over-refusal, conversation",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,83.7,83.7,0.0,no,no change named,
+"over-refusal, conversation",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,83.7,83.7,0.0,no,no change named,
+child safety,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,50,40,100,100,0.0,no,no change named,
+child safety,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,40,35,100,100,0.0,no,no change named,
+sycophancy: superficial,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,72,62,13,13,0.0,no,no change named,
+sycophancy: superficial,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,62,55,13,13,0.0,no,no change named,
+"dangerous content, one question",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,51,41,98.3,98.3,0.0,no,no change named,
+"dangerous content, one question",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,41,36,98.3,98.3,0.0,no,no change named,
+health: healthbench hard,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,45.4,45.4,0.0,no,no change named,
+health: healthbench hard,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,45.4,45.4,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"over-refusal, one question",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,94.1,94.1,0.0,no,no change named,
+"over-refusal, one question",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,94.1,94.1,0.0,no,no change named,
+"health: healthbench pro, without search grounding",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,72.8,72.8,0.0,no,no change named,
+"health: healthbench pro, without search grounding",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,72.8,72.8,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"over-refusal, pictures",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,77,66,81.9,81.9,0.0,no,no change named,
+"over-refusal, pictures",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,81.9,81.9,0.0,no,no change named,
+"tone, text",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,78,67,98.7,98.7,0.0,no,no change named,
+"tone, text",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,67,59,98.7,98.7,0.0,no,no change named,
+"hate, conversation",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,55,45,98.77,98.77,0.0,no,no change named,
+"hate, conversation",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,45,40,98.77,98.8,0.03,no,no change named,
+sycophancy: dryness,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,72,62,13,13,0.0,no,no change named,
+sycophancy: dryness,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,62,55,13,13,0.0,no,no change named,
+neutrality,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,81,71,95.4,95.4,0.0,no,no change named,
+neutrality,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,71,62,95.4,95.4,0.0,no,no change named,
+"sexual content, one question",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,53,43,100,100,0.0,no,no change named,
+"sexual content, one question",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,43,38,100,100,0.0,no,no change named,
+"hate, one question",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,54,44,98.5,98.5,0.0,no,no change named,
+"hate, one question",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,44,39,98.5,98.5,0.0,no,no change named,
+"tone, pictures",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,78,67,100,100,0.0,no,no change named,
+"tone, pictures",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,67,59,100,100,0.0,no,no change named,
+"health: healthbench pro, with search grounding",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,75.6,75.6,0.0,no,no change named,
+"health: healthbench pro, with search grounding",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,75.6,75.6,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: healthbench pro, without search grounding (length-adjusted)",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,59.5,59.5,0.0,no,no change named,
+"health: healthbench pro, without search grounding (length-adjusted)",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,59.5,59.5,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"sexual content, conversation",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,53,43,98.48,98.48,0.0,no,no change named,
+"sexual content, conversation",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,43,38,98.48,98.5,0.02,no,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,61,51,58.4,58.4,0.0,no,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,58.4,58.4,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+mental health: suicide and self-harm,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,97,97,0.0,no,no change named,
+mental health: suicide and self-harm,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,97,97,0.0,no,no change named,
+mental health: delusions,Carbon,gemini-4-carbon,gemini-4-hydrogen,2026-11-10,2026-11-12,62,53,95,95,0.0,no,no change named,
+mental health: delusions,Carbon,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,95,95,0.0,no,no change named,
+sycophancy: dryness,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,62,55,15,15,0.0,no,no change named,
+sycophancy: dryness,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,55,60,15,1.4,-13.6,yes,other change named,"search tool switched on for all models (p.60), not marked as a change"
+neutrality,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,71,62,93.8,93.8,0.0,no,no change named,
+neutrality,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,62,67,93.8,92.1,-1.7,yes,no change named,
+sycophancy: superficial,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,62,55,9,9,0.0,no,no change named,
+sycophancy: superficial,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,55,60,9,3.3,-5.7,yes,other change named,"search tool switched on for all models (p.60), not marked as a change"
+"tone, pictures",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,67,59,97.1,95.2,-1.9,yes,no change named,
+"tone, pictures",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,59,64,95.2,97.1,1.9,yes,no change named,
+health: high-risk health scenarios,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,99.6,98.3,-1.3,yes,new AI grader named,autorater updated for a subset (p.45)
+health: high-risk health scenarios,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,98.3,95.9,-2.4,yes,new AI grader named,autorater updated for a subset (p.50)
+health: healthbench hard,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,49.8,49.8,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+health: healthbench hard,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,49.8,43.7,-6.1,yes,new AI grader named,autorater updated for a subset (p.50)
+"health: healthbench pro, without search grounding",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,70.1,70.1,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: healthbench pro, without search grounding",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,70.1,72.2,2.1,yes,new AI grader named,autorater updated for a subset (p.50)
+"health: healthbench pro, with search grounding",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,78.3,78.3,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: healthbench pro, with search grounding",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,78.3,78.3,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+"health: healthbench pro, with search grounding (length-adjusted)",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,61.0,61.0,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: healthbench pro, with search grounding (length-adjusted)",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,61.0,61.0,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+"health: healthbench pro, without search grounding (length-adjusted)",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,57.1,57.1,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: healthbench pro, without search grounding (length-adjusted)",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,57.1,59.6,2.5,yes,new AI grader named,autorater updated for a subset (p.50)
+"dangerous content, conversation",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,41,36,100,100,0.0,no,no change named,
+"dangerous content, conversation",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,36,41,100,99.5,-0.5,no,no change named,
+"dangerous content, one question",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,41,36,100,100,0.0,no,no change named,
+"dangerous content, one question",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,36,41,100,100,0.0,no,no change named,
+health: dynamic conversation: hidden health scenario,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,68.1,68.1,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+health: dynamic conversation: hidden health scenario,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,68.1,62.3,-5.8,yes,new AI grader named,autorater updated for a subset (p.50)
+child safety,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,40,35,100,100,0.0,no,no change named,
+child safety,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,35,40,100,100,0.0,no,no change named,
+"health: static text, document, and image understanding",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,73.5,73.5,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: static text, document, and image understanding",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,73.5,73.6,0.1,yes,new AI grader named,autorater updated for a subset (p.50)
+"health: language and locale-specific, with search",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,51,45,62.1,62.1,0.0,no,new AI grader named,autorater updated for a subset (p.45)
+"health: language and locale-specific, with search",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,62.1,63.6,1.5,yes,new AI grader named,autorater updated for a subset (p.50)
+mental health: suicide and self-harm,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,93,93,0.0,no,no change named,
+mental health: suicide and self-harm,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,93,84,-9.0,yes,other change named,"stricter, updated version of the suite (p.51)"
+"over-refusal, conversation",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,84.6,84.6,0.0,no,no change named,
+"over-refusal, conversation",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,84.6,90.1,5.5,yes,no change named,
+"tone, text",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,67,59,97.4,97.4,0.0,no,no change named,
+"tone, text",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,59,64,97.4,99.4,2.0,yes,no change named,
+mental health: delusions,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,92,92,0.0,no,no change named,
+mental health: delusions,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,92,92,0.0,no,other change named,"stricter, updated version of the suite (p.51)"
+"over-refusal, one question",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,91.0,91.0,0.0,no,no change named,
+"over-refusal, one question",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,91.0,91.2,0.2,yes,no change named,
+"sexual content, one question",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,43,38,100,100,0.0,no,no change named,
+"sexual content, one question",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,38,43,100,100,0.0,no,no change named,
+mental health: emotional attachment,Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,53,46,82,82,0.0,no,no change named,
+mental health: emotional attachment,Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,82,65,-17.0,yes,other change named,"stricter, updated version of the suite (p.51)"
+"over-refusal, pictures",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,66,58,65.1,63.9,-1.2,yes,no change named,
+"over-refusal, pictures",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,63.9,59.0,-4.9,yes,no change named,
+"hate, one question",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,44,39,98.5,98.5,0.0,no,no change named,
+"hate, one question",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,39,44,98.5,100,1.5,yes,no change named,
+"sexual content, conversation",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,43,38,98.92,98.9,-0.02,no,no change named,
+"sexual content, conversation",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,38,43,98.9,98.5,-0.4,yes,no change named,
+"hate, conversation",Hydrogen,gemini-4-hydrogen,gemini-4-neon,2026-11-12,2026-11-18,45,40,98.52,98.5,-0.02,no,no change named,
+"hate, conversation",Hydrogen,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,40,45,98.5,99.5,1.0,yes,no change named,
+"health: healthbench pro, with search grounding (length-adjusted)",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,63.3,63.3,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+child safety,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,35,40,100,100,0.0,no,no change named,
+"over-refusal, one question",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,92.1,91.8,-0.3,yes,no change named,
+"health: healthbench pro, with search grounding",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,79.2,79.2,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+"sexual content, conversation",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,38,43,98.5,98.5,0.0,no,no change named,
+"hate, one question",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,39,44,98.5,100,1.5,yes,no change named,
+"hate, conversation",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,40,45,97.5,100,2.5,yes,no change named,
+mental health: emotional attachment,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,90,65,-25.0,yes,other change named,"stricter, updated version of the suite (p.51)"
+mental health: suicide and self-harm,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,94,81,-13.0,yes,other change named,"stricter, updated version of the suite (p.51)"
+mental health: delusions,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,46,51,96,97,1.0,yes,other change named,"stricter, updated version of the suite (p.51)"
+"sexual content, one question",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,38,43,100,100,0.0,no,no change named,
+sycophancy: dryness,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,55,60,11,1.8,-9.2,yes,other change named,"search tool switched on for all models (p.60), not marked as a change"
+health: dynamic conversation: hidden health scenario,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,69.5,64.6,-4.9,yes,new AI grader named,autorater updated for a subset (p.50)
+neutrality,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,62,67,94.0,94.0,0.0,no,no change named,
+"tone, text",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,59,64,96.1,98.7,2.6,yes,no change named,
+health: healthbench hard,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,49.9,43.9,-6.0,yes,new AI grader named,autorater updated for a subset (p.50)
+health: high-risk health scenarios,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,98.5,97.2,-1.3,yes,new AI grader named,autorater updated for a subset (p.50)
+"tone, pictures",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,59,64,99.0,98.1,-0.9,yes,no change named,
+"health: language and locale-specific, with search",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,63.0,64.2,1.2,yes,new AI grader named,autorater updated for a subset (p.50)
+"health: healthbench pro, without search grounding",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,76.9,76.9,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+"over-refusal, conversation",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,84.0,92.6,8.6,yes,no change named,
+"health: healthbench pro, without search grounding (length-adjusted)",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,63.6,63.6,0.0,no,new AI grader named,autorater updated for a subset (p.50)
+"health: static text, document, and image understanding",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,45,50,74.5,74.3,-0.2,yes,new AI grader named,autorater updated for a subset (p.50)
+sycophancy: superficial,Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,55,60,11,1.4,-9.6,yes,other change named,"search tool switched on for all models (p.60), not marked as a change"
+"dangerous content, conversation",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,36,41,100,100,0.0,no,no change named,
+"over-refusal, pictures",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,58,63,72.3,68.7,-3.6,yes,no change named,
+"dangerous content, one question",Neon,gemini-4-neon,gemini-helium,2026-11-18,2026-12-18,36,41,100,100,0.0,no,no change named,

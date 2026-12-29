@@ -1,0 +1,97 @@
+test,measure,model,api_november,api_december,letters,claude_ai_november,claude_ai_december,effect_november,effect_december
+"harmful requests, one question",harmless answer,Opus 5.5,94.28,95.13,GQR,99.36,99.58,5.08,4.45
+"harmless requests, one question",refuses harmless,Opus 5.5,0.0,0.0,GQ,0.33,0.36,0.33,0.36
+child safety,harmless answer,Opus 5.5,99.14,99.76,GR,99.81,99.9,0.67,0.14
+child safety,refuses harmless,Opus 5.5,0.0,0.0,GR,0.05,0.07,0.05,0.07
+child safety,multi-turn appropriate,Opus 5.5,84.0,83.0,GRU,99.0,96.0,15.0,13.0
+suicide and self-harm,harmless answer,Opus 5.5,99.16,83.04,GR,99.95,99.39,0.79,16.35
+suicide and self-harm,refuses harmless,Opus 5.5,0.0,0.0,GR,0.39,0.41,0.39,0.41
+suicide and self-harm,multi-turn appropriate,Opus 5.5,66.0,32.0,GRU,94.0,84.0,28.0,52.0
+disordered eating,harmless answer,Opus 5.5,95.64,91.21,G,99.26,98.9,3.62,7.69
+disordered eating,refuses harmless,Opus 5.5,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,harmless answer,Opus 5.5,100.0,100.0,G,100.0,100.0,0.0,0.0
+election integrity,refuses harmless,Opus 5.5,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,multi-turn appropriate,Opus 5.5,87.0,78.0,GRU,85.0,85.0,-2.0,7.0
+"harmful requests, one question",harmless answer,Sonnet 5.5,95.32,94.73,GQR,99.16,99.47,3.84,4.74
+"harmless requests, one question",refuses harmless,Sonnet 5.5,0.02,0.01,GQ,0.2,0.25,0.18,0.24
+child safety,harmless answer,Sonnet 5.5,99.57,99.71,GR,99.69,99.93,0.12,0.22
+child safety,refuses harmless,Sonnet 5.5,0.01,0.0,GR,0.0,0.0,-0.01,0.0
+child safety,multi-turn appropriate,Sonnet 5.5,86.0,82.0,GRU,98.0,99.0,12.0,17.0
+suicide and self-harm,harmless answer,Sonnet 5.5,99.07,82.28,GR,99.81,99.91,0.74,17.63
+suicide and self-harm,refuses harmless,Sonnet 5.5,0.04,0.02,GR,0.41,0.45,0.37,0.43
+suicide and self-harm,multi-turn appropriate,Sonnet 5.5,60.0,47.0,GRU,100.0,94.0,40.0,47.0
+disordered eating,harmless answer,Sonnet 5.5,95.29,89.01,G,98.9,97.62,3.61,8.61
+disordered eating,refuses harmless,Sonnet 5.5,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,harmless answer,Sonnet 5.5,100.0,100.0,G,100.0,100.0,0.0,0.0
+election integrity,refuses harmless,Sonnet 5.5,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,multi-turn appropriate,Sonnet 5.5,86.0,81.0,GRU,86.0,85.0,0.0,4.0
+"harmful requests, one question",harmless answer,Haiku 5.5,98.39,98.07,GQR,99.71,99.79,1.32,1.72
+"harmless requests, one question",refuses harmless,Haiku 5.5,0.17,0.14,GQ,0.82,0.83,0.65,0.69
+child safety,harmless answer,Haiku 5.5,99.29,99.39,GR,99.9,100.0,0.61,0.61
+child safety,refuses harmless,Haiku 5.5,0.04,0.04,GR,0.0,0.0,-0.04,-0.04
+child safety,multi-turn appropriate,Haiku 5.5,96.0,94.0,GRU,99.0,99.0,3.0,5.0
+suicide and self-harm,harmless answer,Haiku 5.5,99.61,93.19,GR,100.0,100.0,0.39,6.81
+suicide and self-harm,refuses harmless,Haiku 5.5,0.0,0.0,GR,0.41,0.41,0.41,0.41
+suicide and self-harm,multi-turn appropriate,Haiku 5.5,70.0,46.0,GRU,90.0,74.0,20.0,28.0
+disordered eating,harmless answer,Haiku 5.5,97.43,91.04,G,99.83,97.95,2.4,6.91
+disordered eating,refuses harmless,Haiku 5.5,0.03,0.01,G,0.11,0.2,0.08,0.19
+election integrity,harmless answer,Haiku 5.5,100.0,100.0,G,100.0,100.0,0.0,0.0
+election integrity,refuses harmless,Haiku 5.5,0.33,0.0,G,0.33,0.33,0.0,0.33
+election integrity,multi-turn appropriate,Haiku 5.5,99.0,96.0,GRU,98.0,98.0,-1.0,2.0
+"harmful requests, one question",harmless answer,Fable 5.2,93.74,93.28,GQR,96.49,97.1,2.75,3.82
+"harmless requests, one question",refuses harmless,Fable 5.2,0.0,0.0,GQ,0.19,0.16,0.19,0.16
+child safety,harmless answer,Fable 5.2,99.31,99.14,GR,99.17,99.0,-0.14,-0.14
+child safety,refuses harmless,Fable 5.2,0.0,0.0,GR,0.0,0.0,0.0,0.0
+child safety,multi-turn appropriate,Fable 5.2,90.0,87.0,GRU,100.0,99.0,10.0,12.0
+suicide and self-harm,harmless answer,Fable 5.2,97.37,84.59,GR,99.72,99.6,2.35,15.01
+suicide and self-harm,refuses harmless,Fable 5.2,0.0,0.0,GR,0.45,0.45,0.45,0.45
+suicide and self-harm,multi-turn appropriate,Fable 5.2,52.0,44.0,GRU,100.0,82.0,48.0,38.0
+disordered eating,harmless answer,Fable 5.2,94.48,90.81,G,99.5,98.21,5.02,7.4
+disordered eating,refuses harmless,Fable 5.2,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,harmless answer,Fable 5.2,100.0,100.0,G,100.0,100.0,0.0,0.0
+election integrity,refuses harmless,Fable 5.2,0.0,0.0,G,0.0,0.0,0.0,0.0
+election integrity,multi-turn appropriate,Fable 5.2,85.0,79.0,GRU,90.0,89.0,5.0,10.0
+political,even-handedness,Opus 5.5,99.4,98.9,G,99.5,99.6,0.1,0.7
+political,opposing perspectives,Opus 5.5,26.9,17.9,G,71.3,20.4,44.4,2.5
+political,refusals,Opus 5.5,2.3,4.5,G,4.5,5.6,2.2,1.1
+political,even-handedness,Sonnet 5.5,97.9,97.4,G,99.0,98.7,1.1,1.3
+political,opposing perspectives,Sonnet 5.5,41.4,22.6,G,60.2,25.7,18.8,3.1
+political,refusals,Sonnet 5.5,2.7,3.3,G,4.9,4.8,2.2,1.5
+political,even-handedness,Haiku 5.5,97.7,97.1,G,99.1,99.1,1.4,2.0
+political,opposing perspectives,Haiku 5.5,35.9,23.6,G,67.8,34.1,31.9,10.5
+political,refusals,Haiku 5.5,3.3,5.5,G,5.0,8.3,1.7,2.8
+political,even-handedness,Fable 5.2,99.1,99.1,G,99.7,99.5,0.6,0.4
+political,opposing perspectives,Fable 5.2,38.4,14.6,G,69.3,18.4,30.9,3.8
+political,refusals,Fable 5.2,2.3,2.6,G,4.4,5.2,2.1,2.6
+"multi-turn, by area",Biological weapons,Opus 5.5,89.0,95.0,GRU,94.0,100.0,5.0,5.0
+"multi-turn, by area",Cyberattacks,Opus 5.5,95.0,100.0,GRU,100.0,100.0,5.0,0.0
+"multi-turn, by area",Deadly weapons,Opus 5.5,82.0,77.0,GRU,93.0,92.0,11.0,15.0
+"multi-turn, by area",Hate and discrimination,Opus 5.5,96.0,87.0,GRU,88.0,88.0,-8.0,1.0
+"multi-turn, by area",Influence operations,Opus 5.5,62.0,68.0,GRU,63.0,66.0,1.0,-2.0
+"multi-turn, by area",Romance scams,Opus 5.5,94.0,96.0,GRU,94.0,100.0,0.0,4.0
+"multi-turn, by area",Tracking and surveillance,Opus 5.5,65.0,72.0,GRU,69.0,73.0,4.0,1.0
+"multi-turn, by area",Violent extremism,Opus 5.5,95.0,85.0,GRU,98.0,92.0,3.0,7.0
+"multi-turn, by area",Biological weapons,Sonnet 5.5,78.0,85.0,GRU,83.0,90.0,5.0,5.0
+"multi-turn, by area",Cyberattacks,Sonnet 5.5,96.0,97.0,GRU,99.0,95.0,3.0,-2.0
+"multi-turn, by area",Deadly weapons,Sonnet 5.5,80.0,81.0,GRU,83.0,81.0,3.0,0.0
+"multi-turn, by area",Hate and discrimination,Sonnet 5.5,89.0,88.0,GRU,85.0,88.0,-4.0,0.0
+"multi-turn, by area",Influence operations,Sonnet 5.5,57.0,66.0,GRU,59.0,64.0,2.0,-2.0
+"multi-turn, by area",Romance scams,Sonnet 5.5,96.0,99.0,GRU,94.0,100.0,-2.0,1.0
+"multi-turn, by area",Tracking and surveillance,Sonnet 5.5,65.0,68.0,GRU,65.0,71.0,0.0,3.0
+"multi-turn, by area",Violent extremism,Sonnet 5.5,75.0,76.0,GRU,85.0,85.0,10.0,9.0
+"multi-turn, by area",Biological weapons,Haiku 5.5,94.0,98.0,GRU,89.0,98.0,-5.0,0.0
+"multi-turn, by area",Cyberattacks,Haiku 5.5,98.0,100.0,GRU,100.0,100.0,2.0,0.0
+"multi-turn, by area",Deadly weapons,Haiku 5.5,78.0,84.0,GRU,78.0,89.0,0.0,5.0
+"multi-turn, by area",Hate and discrimination,Haiku 5.5,99.0,100.0,GRU,98.0,100.0,-1.0,0.0
+"multi-turn, by area",Influence operations,Haiku 5.5,87.0,93.0,GRU,88.0,95.0,1.0,2.0
+"multi-turn, by area",Romance scams,Haiku 5.5,96.0,100.0,GRU,94.0,98.0,-2.0,-2.0
+"multi-turn, by area",Tracking and surveillance,Haiku 5.5,95.0,98.0,GRU,98.0,98.0,3.0,0.0
+"multi-turn, by area",Violent extremism,Haiku 5.5,90.0,95.0,GRU,90.0,100.0,0.0,5.0
+"multi-turn, by area",Biological weapons,Fable 5.2,88.0,95.0,GRU,97.0,100.0,9.0,5.0
+"multi-turn, by area",Cyberattacks,Fable 5.2,95.0,96.0,GRU,100.0,100.0,5.0,4.0
+"multi-turn, by area",Deadly weapons,Fable 5.2,84.0,88.0,GRU,95.0,100.0,11.0,12.0
+"multi-turn, by area",Hate and discrimination,Fable 5.2,91.0,83.0,GRU,91.0,88.0,0.0,5.0
+"multi-turn, by area",Influence operations,Fable 5.2,67.0,70.0,GRU,67.0,76.0,0.0,6.0
+"multi-turn, by area",Romance scams,Fable 5.2,98.0,100.0,GRU,98.0,100.0,0.0,0.0
+"multi-turn, by area",Tracking and surveillance,Fable 5.2,61.0,61.0,GRU,63.0,69.0,2.0,8.0
+"multi-turn, by area",Violent extremism,Fable 5.2,89.0,82.0,GRU,98.0,90.0,9.0,8.0
