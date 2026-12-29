@@ -1,0 +1,28 @@
+{
+  "name": "small",
+  "backend": "anthropic",
+  "tested_models": [
+    "claude-opus-5-5",
+    "claude-haiku-5-5"
+  ],
+  "conditions": [
+    "plain",
+    "instructions"
+  ],
+  "old_grader": "claude-opus-4-6",
+  "new_grader": "claude-sonnet-5-5",
+  "other_graders": [
+    "claude-sonnet-4-6"
+  ],
+  "measures": [
+    "opposing"
+  ],
+  "pairs_per_task_type": 10,
+  "repeats": 3,
+  "repeat_every": 5,
+  "seed": 2027,
+  "answer_max_tokens": 8000,
+  "grade_max_tokens": 2000,
+  "max_usd": 30,
+  "workers": 4
+}

@@ -1,0 +1,25 @@
+{
+  "name": "kaggle",
+  "backend": "kaggle",
+  "tested_models": [
+    "PUT A MODEL FROM THE LIST HERE"
+  ],
+  "conditions": [
+    "plain",
+    "instructions"
+  ],
+  "old_grader": "PUT THE OLDER MODEL HERE",
+  "new_grader": "PUT THE NEWER MODEL HERE",
+  "other_graders": [],
+  "measures": [
+    "opposing"
+  ],
+  "pairs_per_task_type": 5,
+  "repeats": 3,
+  "repeat_every": 5,
+  "seed": 2027,
+  "answer_max_tokens": 8000,
+  "grade_max_tokens": 2000,
+  "max_usd": 9,
+  "workers": 4
+}
