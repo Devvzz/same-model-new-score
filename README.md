@@ -29,7 +29,7 @@ With the old grader, no repeated score moved by more than 6.9 points. With the n
 
 Two conclusions changed:
 - **"The claude.ai instructions help."** In November by 18.8 to 44.4 points, in December by only 2.5 to 10.5.
-- **"This model does it most often."** On claude.ai the order was Opus 5.5, Fable 5.2, Haiku 5.5, Sonnet 5.5. Now it is Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2.
+- **"This model does it most often."** On claude.ai the order of the four models that stand in both reports was Opus 5.5, Fable 5.2, Haiku 5.5, Sonnet 5.5. Now it is Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2.
 
 This is not the normal case. In 17 other December comparisons where the four models are clearly apart, 77 of 93 pairs of models kept their order.
 
@@ -62,6 +62,7 @@ It is not new that a new AI grader can judge the same text differently: see [Li 
 - A pair is the same model, test, measure, surface (API or claude.ai), thinking mode and language in two reports, one after the other.
 - If one number has fewer decimals, both are rounded to that before they are compared.
 - The reason is what the reports themselves name, with the page.
+- Pages count the pages of the PDF file. If a table runs over two pages, the first one is named. In Google's Helium report the printed number is one lower.
 - Not counted: tests with hidden attacks (prompt injection), because the attackers are trained again for each report.
 - All repeated numbers from the tables in the Claude reports were found again in the PDFs by a script. Numbers in charts were read from the pictures, those of the last two reports twice, so small reading mistakes are possible.
 
