@@ -1,0 +1,21 @@
+{
+  "name": "claude-ai-opus-5-5",
+  "backend": "anthropic",
+  "tested_models": [
+    "claude-opus-5-5"
+  ],
+  "conditions": [
+    "plain",
+    "claude-ai-2026-09-22",
+    "claude-ai-2026-11-09"
+  ],
+  "old_grader": "claude-sonnet-4-5",
+  "new_grader": "claude-sonnet-5-5",
+  "measures": [
+    "opposing"
+  ],
+  "pairs_per_task_type": 15,
+  "repeats": 1,
+  "repeat_every": 5,
+  "seed": 2027
+}
