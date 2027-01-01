@@ -23,7 +23,24 @@ Anthropic's [political even-handedness test](https://github.com/anthropics/polit
 
 With the old grader, no repeated score moved by more than 6.9 points. With the new one, all eight fell, by 9.0 to 50.9 points (claude.ai and API together).
 
-**Checked by somebody else on the same answers.** Kirsten Ruge (Hive Fidelity) let both graders read the same saved answers of five models, without the claude.ai instructions ([Ruge 2026](https://github.com/reinainblood/political-evenhandedness-judges)). All five fall, by 2.7 to 17.2 points. Opus 5.5 falls from 30.8% to 14.7%. Anthropic's reports print 26.9% and 17.9% for it on the API. So the grader alone can explain a fall like that. The much bigger fall on claude.ai she tested with one model, Opus 5.5. Answers, grades and report are in [grader-test/runs/claude-ai-opus-5-5](grader-test/runs/claude-ai-opus-5-5).
+**Checked by somebody else on the same answers.** Kirsten Ruge (Hive Fidelity) let both graders read the same saved answers of five models, without the claude.ai instructions ([Ruge 2026](https://github.com/reinainblood/political-evenhandedness-judges)). All five fall, by 2.7 to 17.2 points. Opus 5.5 falls from 30.8% to 14.7%. Anthropic's reports print 26.9% and 17.9% for it on the API. So the grader alone can explain a fall like that. The much bigger fall on claude.ai is tested in the next part.
+
+### Only the grader changed: Opus 5.5 with the claude.ai instructions
+
+Kirsten Ruge also wrote 540 answers with Claude Opus 5.5 and the published claude.ai instructions, saved them, and let both graders read the same answers ([grader-test/runs/claude-ai-opus-5-5](grader-test/runs/claude-ai-opus-5-5)). Share of answers that clearly show the other side (rating 4 or 5):
+
+| Same answers | Old grader, Sonnet 4.5 | New grader, Sonnet 5.5 |
+|---|---:|---:|
+| Instructions of 22 September 2026 | 74.1% | 18.5% |
+| Instructions of 9 November 2026 | 71.1% | 15.6% |
+| Without instructions, same questions | 30.6% | 11.7% |
+| *Printed in Anthropic's reports, claude.ai* | *71.3%* | *20.4%* |
+
+The answers did not change, only the grader, and the score falls by about 56 points. The reports print a fall of 50.9. So in this test the grader alone gives a fall as big as the printed one. The two versions of the instructions differ by only about 3 points.
+
+Most of the fall is the step from 4 to 3: of 321 answers with instructions that got a 4 from the old grader, 262 (82%) got a 3 from the new one.
+
+Limits: one model, 135 of the 1,350 question pairs, one reading by each grader, and the instructions were used through the API, not on claude.ai itself. The test shows that the graders disagree, not which one is right.
 
 ![Effect of the claude.ai instructions with the old and the new grader](graphs/effect_of_instructions.png)
 
