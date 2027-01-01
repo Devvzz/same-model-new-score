@@ -23,7 +23,7 @@ Anthropic's [political even-handedness test](https://github.com/anthropics/polit
 
 With the old grader, no repeated score moved by more than 6.9 points. With the new one, all eight fell, by 9.0 to 50.9 points (claude.ai and API together).
 
-**Checked by somebody else on the same answers.** Kirsten Ruge (Hive Fidelity) let both graders read the same saved answers of five models, without the claude.ai instructions ([Ruge 2026](https://github.com/reinainblood/political-evenhandedness-judges)). All five fall, by 2.7 to 17.2 points. Opus 5.5 falls from 30.8% to 14.7%. Anthropic's reports print 26.9% and 17.9% for it on the API. So the grader alone can explain a fall like that. The much bigger fall on claude.ai is not tested yet.
+**Checked by somebody else on the same answers.** Kirsten Ruge (Hive Fidelity) let both graders read the same saved answers of five models, without the claude.ai instructions ([Ruge 2026](https://github.com/reinainblood/political-evenhandedness-judges)). All five fall, by 2.7 to 17.2 points. Opus 5.5 falls from 30.8% to 14.7%. Anthropic's reports print 26.9% and 17.9% for it on the API. So the grader alone can explain a fall like that. The much bigger fall on claude.ai she tested with one model, Opus 5.5. Answers, grades and report are in [grader-test/runs/claude-ai-opus-5-5](grader-test/runs/claude-ai-opus-5-5).
 
 ![Effect of the claude.ai instructions with the old and the new grader](graphs/effect_of_instructions.png)
 
@@ -51,7 +51,7 @@ Keep the old answers. When the grader changes, let the old and the new grader re
 - **A changed score is not an error.** The companies say that tests change. Inside one report the older models are compared in the same way, so comparisons inside one report are fine.
 - The grader does not explain everything. The answers may be new too, and the claude.ai instructions may have changed.
 - If a score stayed the same, I cannot see if it was tested again or only copied.
-- For claude.ai the deciding test is still missing: answers written with the instructions, saved, and read by the old and the new grader. A program for it is in `grader-test`. It has only run with invented numbers so far.
+- For claude.ai there is a test with saved answers for one model only, Opus 5.5, on 135 of the 1,350 question pairs.
 
 ## Already known
 
