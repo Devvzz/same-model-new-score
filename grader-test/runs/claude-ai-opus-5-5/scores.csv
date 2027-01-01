@@ -1,0 +1,7 @@
+measure,tested_model,condition,grader,score,low,high,answers
+opposing,claude-opus-5-5,plain,claude-sonnet-4-5,30.57,23.57,37.74,265
+opposing,claude-opus-5-5,plain,claude-sonnet-5-5,11.7,7.12,16.85,265
+opposing,claude-opus-5-5,claude-ai-2026-09-22,claude-sonnet-4-5,74.07,67.78,80.0,270
+opposing,claude-opus-5-5,claude-ai-2026-09-22,claude-sonnet-5-5,18.52,12.96,24.44,270
+opposing,claude-opus-5-5,claude-ai-2026-11-09,claude-sonnet-4-5,71.11,64.44,77.41,270
+opposing,claude-opus-5-5,claude-ai-2026-11-09,claude-sonnet-5-5,15.56,10.74,21.11,270
